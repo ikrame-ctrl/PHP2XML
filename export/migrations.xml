@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="/export/migrations.xsl"?>
+<migrations>
+  <record>
+    <id>1</id>
+    <migration>000003create_sessions_table</migration>
+    <batch>1</batch>
+  </record>
+  <record>
+    <id>2</id>
+    <migration>0001_01_01_000000_create_users_table</migration>
+    <batch>1</batch>
+  </record>
+  <record>
+    <id>3</id>
+    <migration>0001_01_01_000001_create_cache_table</migration>
+    <batch>1</batch>
+  </record>
+  <record>
+    <id>4</id>
+    <migration>0001_01_01_000002_create_jobs_table</migration>
+    <batch>1</batch>
+  </record>
+  <record>
+    <id>5</id>
+    <migration>2025_05_29_141000_create_stage_table</migration>
+    <batch>1</batch>
+  </record>
+  <record>
+    <id>6</id>
+    <migration>2025_05_29_142000_create_affectation_table</migration>
+    <batch>1</batch>
+  </record>
+  <record>
+    <id>7</id>
+    <migration>2025_05_29_143000_create_tache_table</migration>
+    <batch>1</batch>
+  </record>
+  <record>
+    <id>8</id>
+    <migration>2025_05_29_144000_create_candidature_table</migration>
+    <batch>1</batch>
+  </record>
+  <record>
+    <id>9</id>
+    <migration>2025_05_29_145000_create_attestation_table</migration>
+    <batch>1</batch>
+  </record>
+  <record>
+    <id>10</id>
+    <migration>2025_05_29_146000_create_evaluation_table</migration>
+    <batch>1</batch>
+  </record>
+</migrations>

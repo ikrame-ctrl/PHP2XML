@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Visualisation XSLT</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f8f9fa; margin: 0; padding: 0; }
+    .container { max-width: 900px; margin: 40px auto; background: #fff; border-radius: 10px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); padding: 30px; }
+    h1 { color: #4CAF50; }
+    #result { margin-top: 30px; }
+    .error { color: #dc3545; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Visualisation XSLT</h1>
+    <div id="result">Chargement...</div>
+  </div>
+  <script>
+    // Récupère le nom de la table depuis l'URL
+    function getParam(name) {
+      const url = new URL(window.location.href);
+      return url.searchParams.get(name);
+    }
+    const table = getParam('table');
+    if (!table) {
+      document.getElementById('result').innerHTML = '<span class="error">Aucune table spécifiée.</span>';
+    } else {
+      const xmlUrl = `/data/${table}.xml`;
+      const xslUrl = `/templates/${table}.xsl`;
+      Promise.all([
+        fetch(xmlUrl).then(r => r.ok ? r.text() : Promise.reject('XML introuvable')),
+        fetch(xslUrl).then(r => r.ok ? r.text() : Promise.reject('XSLT introuvable'))
+      ]).then(([xmlText, xslText]) => {
+        const parser = new DOMParser();
+        const xml = parser.parseFromString(xmlText, 'text/xml');
+        const xsl = parser.parseFromString(xslText, 'text/xml');
+        if (window.XSLTProcessor) {
+          const xsltProcessor = new XSLTProcessor();
+          xsltProcessor.importStylesheet(xsl);
+          const resultDocument = xsltProcessor.transformToFragment(xml, document);
+          const resultDiv = document.getElementById('result');
+          resultDiv.innerHTML = '';
+          resultDiv.appendChild(resultDocument);
+        } else {
+          document.getElementById('result').innerHTML = '<span class="error">Votre navigateur ne supporte pas XSLTProcessor.</span>';
+        }
+      }).catch(err => {
+        document.getElementById('result').innerHTML = `<span class="error">Erreur : ${err}</span>`;
+      });
+    }
+  </script>
+</body>
+</html>

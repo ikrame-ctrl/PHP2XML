@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visualisation des données</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        .container { max-width: 1200px; margin: 0 auto; }
+        .table-container { overflow-x: auto; margin-top: 20px; }
+        table { border-collapse: collapse; width: 100%; }
+        th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+        th { background-color: #4CAF50; color: white; position: sticky; top: 0; }
+        tr:nth-child(even) { background-color: #f2f2f2; }
+        tr:hover { background-color: #e9f7e9; }
+        .error { color: #d9534f; padding: 10px; margin: 10px 0; border: 1px solid #d9534f; }
+        .controls { margin-bottom: 20px; padding: 10px; background: #f8f9fa; border-radius: 5px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Visualisation des données</h1>
+        <div class="controls">
+            <button onclick="window.location.href='/data'">Retour à la liste</button>
+        </div>
+        <div id="content"></div>
+    </div>
+
+    <script>
+        // Récupère le nom de la table depuis l'URL
+        const urlParams = new URLSearchParams(window.location.search);
+        const tableName = urlParams.get('table');
+        
+        if (tableName) {
+            // Charge le XML et applique la transformation XSLT
+            const xmlPath = `/export/${tableName}.xml`;
+            
+            fetch(xmlPath)
+                .then(response => {
+                    if (!response.ok) throw new Error('Fichier non trouvé');
+                    return response.text();
+                })
+                .then(xmlText => {
+                    const parser = new DOMParser();
+                    const xmlDoc = parser.parseFromString(xmlText, "text/xml");
+                    
+                    // Vérifie s'il y a une erreur XML
+                    const errorNode = xmlDoc.querySelector('parsererror');
+                    if (errorNode) {
+                        document.getElementById('content').innerHTML = `
+                            <div class="error">
+                                Erreur de parsing XML: ${errorNode.textContent}
+                            </div>`;
+                        return;
+                    }
+                    
+                    // Charge le XSLT correspondant
+                    const xsltPath = `/export/${tableName}.xsl`;
+                    
+                    fetch(xsltPath)
+                        .then(response => {
+                            if (!response.ok) throw new Error('XSLT non trouvé');
+                            return response.text();
+                        })
+                        .then(xsltText => {
+                            const xsltDoc = parser.parseFromString(xsltText, "text/xml");
+                            
+                            // Crée un processeur XSLT
+                            const processor = new XSLTProcessor();
+                            processor.importStylesheet(xsltDoc);
+                            
+                            // Applique la transformation
+                            const resultDoc = processor.transformToDocument(xmlDoc);
+                            const resultHtml = new XMLSerializer().serializeToString(resultDoc);
+                            
+                            // Affiche le résultat
+                            document.getElementById('content').innerHTML = resultHtml;
+                        })
+                        .catch(error => {
+                            document.getElementById('content').innerHTML = `
+                                <div class="error">
+                                    Erreur de chargement XSLT: ${error.message}
+                                </div>`;
+                        });
+                })
+                .catch(error => {
+                    document.getElementById('content').innerHTML = `
+                        <div class="error">
+                            Erreur de chargement XML: ${error.message}
+                        </div>`;
+                });
+        } else {
+            document.getElementById('content').innerHTML = `
+                <div class="error">
+                    Aucune table spécifiée dans l'URL.
+                </div>`;
+        }
+    </script>
+</body>
+</html>

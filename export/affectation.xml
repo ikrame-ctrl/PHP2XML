@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="/export/affectation.xsl"?>
+<affectation>
+  <record>
+    <id>1</id>
+    <RH>2</RH>
+    <stage>1</stage>
+    <date_affectation>Sun Jun 08 2025 00:00:00 GMT+0100 (UTC+01:00)</date_affectation>
+    <created_at>Sun Jun 08 2025 12:25:05 GMT+0100 (UTC+01:00)</created_at>
+    <updated_at>Sun Jun 08 2025 12:25:05 GMT+0100 (UTC+01:00)</updated_at>
+  </record>
+  <record>
+    <id>2</id>
+    <RH>2</RH>
+    <stage>2</stage>
+    <date_affectation>Sun Jun 08 2025 00:00:00 GMT+0100 (UTC+01:00)</date_affectation>
+    <created_at>Sun Jun 08 2025 12:27:36 GMT+0100 (UTC+01:00)</created_at>
+    <updated_at>Sun Jun 08 2025 12:27:36 GMT+0100 (UTC+01:00)</updated_at>
+  </record>
+  <record>
+    <id>3</id>
+    <RH>2</RH>
+    <stage>2</stage>
+    <date_affectation>Sun Jun 22 2025 00:00:00 GMT+0100 (UTC+01:00)</date_affectation>
+    <created_at>Sun Jun 08 2025 12:28:50 GMT+0100 (UTC+01:00)</created_at>
+    <updated_at>Sun Jun 08 2025 12:28:50 GMT+0100 (UTC+01:00)</updated_at>
+  </record>
+  <record>
+    <id>4</id>
+    <RH>2</RH>
+    <stage>2</stage>
+    <date_affectation>Sun Jun 08 2025 00:00:00 GMT+0100 (UTC+01:00)</date_affectation>
+    <created_at>Sun Jun 08 2025 12:31:58 GMT+0100 (UTC+01:00)</created_at>
+    <updated_at>Sun Jun 08 2025 12:31:58 GMT+0100 (UTC+01:00)</updated_at>
+  </record>
+  <record>
+    <id>5</id>
+    <RH>2</RH>
+    <stage>1</stage>
+    <date_affectation>Sun Jun 08 2025 00:00:00 GMT+0100 (UTC+01:00)</date_affectation>
+    <created_at>Sun Jun 08 2025 12:35:10 GMT+0100 (UTC+01:00)</created_at>
+    <updated_at>Sun Jun 08 2025 12:35:10 GMT+0100 (UTC+01:00)</updated_at>
+  </record>
+  <record>
+    <id>6</id>
+    <RH>2</RH>
+    <stage>1</stage>
+    <date_affectation>Sun Jun 08 2025 00:00:00 GMT+0100 (UTC+01:00)</date_affectation>
+    <created_at>Sun Jun 08 2025 12:35:23 GMT+0100 (UTC+01:00)</created_at>
+    <updated_at>Sun Jun 08 2025 12:35:23 GMT+0100 (UTC+01:00)</updated_at>
+  </record>
+  <record>
+    <id>7</id>
+    <RH>2</RH>
+    <stage>1</stage>
+    <date_affectation>Sun Jun 08 2025 00:00:00 GMT+0100 (UTC+01:00)</date_affectation>
+    <created_at>Sun Jun 08 2025 23:01:44 GMT+0100 (UTC+01:00)</created_at>
+    <updated_at>Sun Jun 08 2025 23:01:44 GMT+0100 (UTC+01:00)</updated_at>
+  </record>
+  <record>
+    <id>8</id>
+    <RH>2</RH>
+    <stage>2</stage>
+    <date_affectation>Sun Jun 08 2025 00:00:00 GMT+0100 (UTC+01:00)</date_affectation>
+    <created_at>Sun Jun 08 2025 23:03:26 GMT+0100 (UTC+01:00)</created_at>
+    <updated_at>Sun Jun 08 2025 23:03:26 GMT+0100 (UTC+01:00)</updated_at>
+  </record>
+  <record>
+    <id>9</id>
+    <RH>2</RH>
+    <stage>4</stage>
+    <date_affectation>Mon Jun 09 2025 00:00:00 GMT+0100 (UTC+01:00)</date_affectation>
+    <created_at>Mon Jun 09 2025 21:09:45 GMT+0100 (UTC+01:00)</created_at>
+    <updated_at>Mon Jun 09 2025 21:09:45 GMT+0100 (UTC+01:00)</updated_at>
+  </record>
+  <record>
+    <id>10</id>
+    <RH>2</RH>
+    <stage>2</stage>
+    <date_affectation>Mon Jun 09 2025 00:00:00 GMT+0100 (UTC+01:00)</date_affectation>
+    <created_at>Mon Jun 09 2025 23:00:08 GMT+0100 (UTC+01:00)</created_at>
+    <updated_at>Mon Jun 09 2025 23:00:08 GMT+0100 (UTC+01:00)</updated_at>
+  </record>
+</affectation>

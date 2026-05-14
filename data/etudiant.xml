@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="etudiant.xsl"?>
+<etudiant>
+  <record>
+    <cne>12345</cne>
+    <nom>Dupont</nom>
+    <prenom>Ahmed</prenom>
+    <adresse>Rue 1</adresse>
+  </record>
+  <record>
+    <cne>67890</cne>
+    <nom>Martin</nom>
+    <prenom>Sara</prenom>
+    <adresse>Rue 2</adresse>
+  </record>
+</etudiant>

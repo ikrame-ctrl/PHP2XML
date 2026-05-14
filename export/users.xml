@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="/export/users.xsl"?>
+<users>
+  <record>
+    <id_user>1</id_user>
+    <nom>nom01</nom>
+    <prenom>prenom01</prenom>
+    <email>email01@gmail.com</email>
+    <password>$2y$12$ou/kXdMZzDY9ou/cT2iLpuPYaCv2OShqF6bH4fs8l1PDyzWlAbC4i</password>
+    <role>encadrant</role>
+    <remember_token></remember_token>
+    <created_at></created_at>
+    <updated_at>Fri May 30 2025 15:37:56 GMT+0100 (UTC+01:00)</updated_at>
+  </record>
+  <record>
+    <id_user>2</id_user>
+    <nom>nom02</nom>
+    <prenom>prenom02</prenom>
+    <email>email02@gmail.com</email>
+    <password>$2y$12$r3Hr/bdL5ojB3xfsJS8e6.PLLQF128qvUv3V4UjBvWRMQbqSa14.K</password>
+    <role>RH</role>
+    <remember_token></remember_token>
+    <created_at>Mon Jun 02 2025 15:01:20 GMT+0100 (UTC+01:00)</created_at>
+    <updated_at>Mon Jun 02 2025 15:01:20 GMT+0100 (UTC+01:00)</updated_at>
+  </record>
+  <record>
+    <id_user>3</id_user>
+    <nom>nom03</nom>
+    <prenom>prenom03</prenom>
+    <email>email03@gmail.com</email>
+    <password>$2y$12$NQtg0NRT0a2j9hQgzXMebuc0TEYuDUA5KJOJjNMoM3MGLmRY.IFdq</password>
+    <role>stagiaire</role>
+    <remember_token></remember_token>
+    <created_at>Mon Jun 02 2025 15:21:37 GMT+0100 (UTC+01:00)</created_at>
+    <updated_at>Mon Jun 02 2025 15:21:37 GMT+0100 (UTC+01:00)</updated_at>
+  </record>
+  <record>
+    <id_user>4</id_user>
+    <nom>nom04</nom>
+    <prenom>prenom04</prenom>
+    <email>email04@gmail.com</email>
+    <password>$2y$12$Elm8tFOX.XFiFgXxD7VbEuRpqd9oua.7d6FHXVCzkVb8P5VEIyljy</password>
+    <role>stagiaire</role>
+    <remember_token></remember_token>
+    <created_at>Mon Jun 02 2025 15:24:53 GMT+0100 (UTC+01:00)</created_at>
+    <updated_at>Mon Jun 02 2025 15:24:53 GMT+0100 (UTC+01:00)</updated_at>
+  </record>
+  <record>
+    <id_user>5</id_user>
+    <nom>nom05</nom>
+    <prenom>prenom05</prenom>
+    <email>email05@gmail.com</email>
+    <password>$2y$12$CliWl1XVZ2bhWXmj55065OIWuANnJkDjrm1xCc.1jlmnU4psjznQG</password>
+    <role>stagiaire</role>
+    <remember_token></remember_token>
+    <created_at></created_at>
+    <updated_at></updated_at>
+  </record>
+  <record>
+    <id_user>6</id_user>
+    <nom>nom06</nom>
+    <prenom>prenom06</prenom>
+    <email>email06@gmail.com</email>
+    <password>$2y$12$RtCnQ2/g.QTIXmIz70Q0we5c6cVpteGb1sX7NpgPxIwOLs6r0qtFO</password>
+    <role>encadrant</role>
+    <remember_token></remember_token>
+    <created_at></created_at>
+    <updated_at></updated_at>
+  </record>
+  <record>
+    <id_user>7</id_user>
+    <nom>nom07</nom>
+    <prenom>prenom07</prenom>
+    <email>email07@gmail.com</email>
+    <password>$2y$12$eS3fv252QuJ3lZiiubo9ne/szknoPA/v3YaXWBEp8EfAhAd5Q8b96</password>
+    <role>stagiaire</role>
+    <remember_token></remember_token>
+    <created_at>Mon Jun 09 2025 20:52:02 GMT+0100 (UTC+01:00)</created_at>
+    <updated_at>Mon Jun 09 2025 20:52:02 GMT+0100 (UTC+01:00)</updated_at>
+  </record>
+</users>

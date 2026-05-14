@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="/export/stage.xsl"?>
+<stage>
+  <record>
+    <id_Stage>1</id_Stage>
+    <titre>stage01</titre>
+    <description>stage observation</description>
+    <date_debut>Wed Jun 04 2025 00:00:00 GMT+0100 (UTC+01:00)</date_debut>
+    <date_fin>Wed Jul 02 2025 00:00:00 GMT+0100 (UTC+01:00)</date_fin>
+    <encadrant>1</encadrant>
+    <created_at></created_at>
+    <updated_at></updated_at>
+  </record>
+  <record>
+    <id_Stage>2</id_Stage>
+    <titre>titre test</titre>
+    <description>test</description>
+    <date_debut>Wed Jun 04 2025 00:00:00 GMT+0100 (UTC+01:00)</date_debut>
+    <date_fin>Fri Jun 13 2025 00:00:00 GMT+0100 (UTC+01:00)</date_fin>
+    <encadrant>6</encadrant>
+    <created_at>Sat Jun 07 2025 19:57:27 GMT+0100 (UTC+01:00)</created_at>
+    <updated_at>Mon Jun 09 2025 23:00:08 GMT+0100 (UTC+01:00)</updated_at>
+  </record>
+  <record>
+    <id_Stage>3</id_Stage>
+    <titre>titre offre</titre>
+    <description>test02</description>
+    <date_debut>Sat Jun 07 2025 00:00:00 GMT+0100 (UTC+01:00)</date_debut>
+    <date_fin>Sun Sep 07 2025 00:00:00 GMT+0100 (UTC+01:00)</date_fin>
+    <encadrant>6</encadrant>
+    <created_at>Sat Jun 07 2025 20:04:01 GMT+0100 (UTC+01:00)</created_at>
+    <updated_at>Sat Jun 07 2025 20:04:01 GMT+0100 (UTC+01:00)</updated_at>
+  </record>
+  <record>
+    <id_Stage>4</id_Stage>
+    <titre>titre 033</titre>
+    <description>description03</description>
+    <date_debut>Sun Jun 08 2025 00:00:00 GMT+0100 (UTC+01:00)</date_debut>
+    <date_fin>Mon Sep 08 2025 00:00:00 GMT+0100 (UTC+01:00)</date_fin>
+    <encadrant>1</encadrant>
+    <created_at>Sun Jun 08 2025 09:44:17 GMT+0100 (UTC+01:00)</created_at>
+    <updated_at>Mon Jun 09 2025 21:09:45 GMT+0100 (UTC+01:00)</updated_at>
+  </record>
+  <record>
+    <id_Stage>5</id_Stage>
+    <titre>titre 033</titre>
+    <description>ff</description>
+    <date_debut>Mon Jun 09 2025 00:00:00 GMT+0100 (UTC+01:00)</date_debut>
+    <date_fin>Tue Sep 09 2025 00:00:00 GMT+0100 (UTC+01:00)</date_fin>
+    <encadrant></encadrant>
+    <created_at>Mon Jun 09 2025 23:05:55 GMT+0100 (UTC+01:00)</created_at>
+    <updated_at>Mon Jun 09 2025 23:05:55 GMT+0100 (UTC+01:00)</updated_at>
+  </record>
+</stage>

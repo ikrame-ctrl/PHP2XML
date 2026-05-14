@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="/export/candidature.xsl"?>
+<candidature>
+  <record>
+    <id_Candidature>5</id_Candidature>
+    <stagiaire>3</stagiaire>
+    <stage>1</stage>
+    <statut>acceptée</statut>
+    <demande>demande pour un stage</demande>
+    <date_soumission>Sat Jun 07 2025 00:00:00 GMT+0100 (UTC+01:00)</date_soumission>
+    <created_at>Sat Jun 07 2025 08:59:28 GMT+0100 (UTC+01:00)</created_at>
+    <updated_at>Sat Jun 07 2025 18:04:59 GMT+0100 (UTC+01:00)</updated_at>
+  </record>
+  <record>
+    <id_Candidature>6</id_Candidature>
+    <stagiaire>5</stagiaire>
+    <stage>1</stage>
+    <statut>acceptée</statut>
+    <demande>demande stage</demande>
+    <date_soumission>Sat Jun 07 2025 00:00:00 GMT+0100 (UTC+01:00)</date_soumission>
+    <created_at>Sat Jun 07 2025 09:09:01 GMT+0100 (UTC+01:00)</created_at>
+    <updated_at>Sat Jun 07 2025 18:28:15 GMT+0100 (UTC+01:00)</updated_at>
+  </record>
+  <record>
+    <id_Candidature>7</id_Candidature>
+    <stagiaire>5</stagiaire>
+    <stage>2</stage>
+    <statut>acceptée</statut>
+    <demande>demand</demande>
+    <date_soumission>Invalid Date</date_soumission>
+    <created_at></created_at>
+    <updated_at>Sun Jun 08 2025 09:45:18 GMT+0100 (UTC+01:00)</updated_at>
+  </record>
+  <record>
+    <id_Candidature>8</id_Candidature>
+    <stagiaire>5</stagiaire>
+    <stage>2</stage>
+    <statut>refusée</statut>
+    <demande>ff</demande>
+    <date_soumission>Invalid Date</date_soumission>
+    <created_at></created_at>
+    <updated_at>Sun Jun 08 2025 09:47:57 GMT+0100 (UTC+01:00)</updated_at>
+  </record>
+  <record>
+    <id_Candidature>9</id_Candidature>
+    <stagiaire>3</stagiaire>
+    <stage>2</stage>
+    <statut>acceptée</statut>
+    <demande>demande 03</demande>
+    <date_soumission>Sun Jun 08 2025 00:00:00 GMT+0100 (UTC+01:00)</date_soumission>
+    <created_at>Sun Jun 08 2025 12:37:26 GMT+0100 (UTC+01:00)</created_at>
+    <updated_at>Mon Jun 09 2025 23:00:01 GMT+0100 (UTC+01:00)</updated_at>
+  </record>
+  <record>
+    <id_Candidature>10</id_Candidature>
+    <stagiaire>3</stagiaire>
+    <stage>4</stage>
+    <statut>acceptée</statut>
+    <demande>demande</demande>
+    <date_soumission>Mon Jun 09 2025 00:00:00 GMT+0100 (UTC+01:00)</date_soumission>
+    <created_at>Mon Jun 09 2025 21:01:27 GMT+0100 (UTC+01:00)</created_at>
+    <updated_at>Mon Jun 09 2025 21:08:46 GMT+0100 (UTC+01:00)</updated_at>
+  </record>
+</candidature>
