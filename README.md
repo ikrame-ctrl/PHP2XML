@@ -36,7 +36,7 @@ node server.js
 Le serveur écoute par défaut sur http://localhost:3000
 
 ## Utilisation
-- Ouvrir l'interface principale dans le navigateur : `index.html` ou `http://localhost:3000`.
+- Ouvrir http://localhost:3000 dans le navigateur
 - Télécharger un fichier ZIP contenant une application PHP via le formulaire (endpoint `/upload`).
 - Après traitement, les fichiers XML sont disponibles dans le dossier `data/` et sont visualisables via l'interface (`/data` ou `/view/:table`).
 - Vous pouvez télécharger l'ensemble XML+XSL via `/download-app`.
